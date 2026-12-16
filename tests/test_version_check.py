@@ -44,6 +44,12 @@ def test_match_advisories_current_ranges():
     assert all(a["severity"] in {"medium", "low"} for a in med)
 
 
+def test_legacy_pages_router_main_chunk_version():
+    text = "window.next={version:n.version,get router(){return n.router}};z=\"14.2.23\",G=()=>{}"
+    m = cv.NEXT_MAIN_CHUNK_VERSION.search(text)
+    assert m and m.group(1) == "14.2.23"
+
+
 def test_detects_version_from_mock_chunks():
     proc = subprocess.Popen(
         [sys.executable, str(ROOT / "tests" / "mock_server.py"), "--mode", "positive", "--port", "18082"],

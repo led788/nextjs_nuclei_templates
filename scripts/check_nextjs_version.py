@@ -44,6 +44,9 @@ NEXT_VERSION_PATTERNS = [
     re.compile(r'version:"([^"]+)",(?:appDir|router|emitter):'),
     re.compile(r'"next"\s*,\s*"(\d+\.\d+\.\d+(?:[-+][\w.+-]+)?")\s*[,)]'),
 ]
+# Pages Router main chunk: window.next={version:n.version,...}; the bundle keeps
+# the actual version in a nearby variable: z="14.2.23".
+NEXT_MAIN_CHUNK_VERSION = re.compile(r'(?:^|[,;(])[A-Za-z_$][\w$]{0,3}\s*=\s*"(1[0-9]\.\d+\.\d+(?:[-+][\w.+-]+)?)"')
 REACT_VERSION_PATTERNS = [
     re.compile(r'version:"([^"]+)",rendererPackageName:"react-dom"'),
     re.compile(r'rendererPackageName:"react-dom"[^}]{0,120}?version:"([^"]+)"'),
@@ -228,6 +231,10 @@ def detect_versions(url: str, *, timeout: float = 12.0, max_chunks: int = 60, wo
                     continue
                 if not result["versions"]["next"]:
                     result["versions"]["next"] = _first(NEXT_VERSION_PATTERNS, text)
+                    if not result["versions"]["next"] and "window.next" in text:
+                        m = NEXT_MAIN_CHUNK_VERSION.search(text)
+                        if m:
+                            result["versions"]["next"] = m.group(1)
                 if not result["versions"]["react"]:
                     result["versions"]["react"] = _first(REACT_VERSION_PATTERNS, text)
                 if result["versions"]["next"] and result["versions"]["react"]:
