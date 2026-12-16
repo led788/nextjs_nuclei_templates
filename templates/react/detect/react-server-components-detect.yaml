@@ -1,0 +1,50 @@
+id: react-server-components-detect
+
+info:
+  name: React Server Components - Detect
+  author: nextjs-nuclei-templates
+  severity: info
+  description: |
+    Detects React Server Components / Server Functions endpoints by requesting
+    the page with RSC: 1 and Accept: text/x-component. Frameworks supporting
+    RSC (Next.js App Router, React Router RSC, Waku, Parcel/Turbopack RSC)
+    answer with a React Flight payload and Content-Type text/x-component.
+  reference:
+    - https://react.dev/reference/rsc/server-components
+    - https://react.dev/reference/rsc/server-functions
+  metadata:
+    verified: true
+    max-request: 1
+    vendor: meta
+    product: react
+  tags: tech,react,rsc,detect
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/"
+    headers:
+      RSC: "1"
+      Accept: "text/x-component"
+    host-redirects: true
+    max-redirects: 3
+
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+
+      - type: word
+        part: header
+        words:
+          - "text/x-component"
+        case-insensitive: true
+        condition: or
+
+      - type: regex
+        part: body
+        regex:
+          - '(?m)^[0-9a-f]+:'
+          - '\["\$","'
+        condition: or

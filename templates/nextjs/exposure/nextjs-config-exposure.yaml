@@ -1,0 +1,43 @@
+id: nextjs-config-exposure
+
+info:
+  name: Next.js - Config File Exposure
+  author: nextjs-nuclei-templates
+  severity: medium
+  description: |
+    The Next.js configuration file (next.config.js/.mjs/.cjs/.ts) is publicly
+    accessible. It can disclose environment configuration, rewrites, image
+    allow-lists, webpack settings and internal hostnames.
+  reference:
+    - https://nextjs.org/docs/app/api-reference/config/next-config-js
+  metadata:
+    verified: true
+    max-request: 4
+    vendor: vercel
+    product: next.js
+  tags: exposure,nextjs,react,config
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/next.config.js"
+      - "{{BaseURL}}/next.config.mjs"
+      - "{{BaseURL}}/next.config.cjs"
+      - "{{BaseURL}}/next.config.ts"
+
+    stop-at-first-match: true
+
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+
+      - type: regex
+        part: body
+        regex:
+          - '(?i)(?:module\.exports\s*=|export\s+default\s+|defineConfig\(\))[\s\S]*(?:nextConfig|reactStrictMode|poweredByHeader|typescript|images|rewrites|redirects|webpack|experimental|compiler|output)'
+
+      - type: dsl
+        dsl:
+          - "!contains(tolower(body), '<html') && !contains(tolower(body), '<!doctype')"

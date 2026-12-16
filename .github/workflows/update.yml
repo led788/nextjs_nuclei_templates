@@ -1,0 +1,50 @@
+name: update-intel
+
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.23"
+
+      - name: Install nuclei
+        run: |
+          go install -v github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Refresh upstream diff and advisories
+        run: ./scripts/update.sh
+
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "chore: update Next.js/React templates and advisories"
+          title: "chore: update Next.js/React templates and advisories"
+          body: |
+            Automated weekly update.
+
+            - `sources.lock.json` and `reports/upstream-diff.md` show upstream changes.
+            - `data/advisories.json` and `docs/coverage.md` show advisory changes.
+            - Review new templates before merging; nothing is auto-imported by this workflow.
+          branch: update/intel
+          delete-branch: true
+          labels: automated,update

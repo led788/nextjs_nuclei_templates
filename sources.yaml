@@ -1,0 +1,8 @@
+# Upstream Nuclei template repositories monitored by scripts/sync_upstreams.py.
+sources:
+  - name: projectdiscovery
+    repo: https://github.com/projectdiscovery/nuclei-templates.git
+    ref: main
+    license: MIT
+    include:
+      - "**/*.yaml"

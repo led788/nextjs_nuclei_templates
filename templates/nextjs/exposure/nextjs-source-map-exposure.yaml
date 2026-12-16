@@ -1,0 +1,76 @@
+id: nextjs-source-map-exposure
+
+info:
+  name: Next.js - Public Source Maps Exposure
+  author: nextjs-nuclei-templates
+  severity: medium
+  description: |
+    A JavaScript chunk under /_next/static/ is served together with its
+    public source map (.js.map). Source maps can expose original application
+    source code, internal paths, comments and API details.
+  reference:
+    - https://nextjs.org/docs/app/api-reference/config/next-config-js/productionBrowserSourceMaps
+  metadata:
+    verified: true
+    max-request: 2
+    vendor: vercel
+    product: next.js
+    shodan-query: http.html:"/_next/static"
+  tags: exposure,nextjs,react,sourcemap
+
+flow: http(1) && http(2)
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/"
+    host-redirects: true
+    max-redirects: 3
+
+    matchers:
+      - type: regex
+        part: body
+        internal: true
+        regex:
+          - '(?:src|href)=["''](/[^"'']*_next/static/[^"''?\s]+\.js)'
+
+    extractors:
+      - type: regex
+        part: body
+        name: js_path
+        group: 1
+        internal: true
+        regex:
+          - '(?:src|href)=["''](/[^"'']*_next/static/[^"''?\s]+\.js)'
+
+  - method: GET
+    path:
+      - "{{BaseURL}}{{js_path}}.map"
+
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+
+      - type: word
+        part: header
+        words:
+          - "application/json"
+          - "javascript"
+        condition: or
+        case-insensitive: true
+
+      - type: word
+        part: body
+        words:
+          - '"version"'
+          - '"mappings"'
+        condition: and
+
+      - type: regex
+        part: body
+        regex:
+          - '"sources"\s*:\s*\['
+          - '"file"\s*:\s*"'
+        condition: and

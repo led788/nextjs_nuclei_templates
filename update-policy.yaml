@@ -1,0 +1,23 @@
+# Policy for scripts/sync_upstreams.py --apply.
+# IDs already covered by curated templates are skipped automatically; the list
+# below prevents duplicates when an upstream template is intentionally replaced
+# by a curated version.
+ignore_ids:
+  - nextjs-vite-public-env
+  - next-js-cache-poisoning
+  - nextjs-rsc-cache
+  - nextjs-redirect
+  - CVE-2025-29927-HEADLESS
+  - CVE-2025-57822
+
+canonical:
+  next-js-config-file: nextjs-config-exposure
+  nextjs-vite-public-env: nextjs-public-env-exposure
+  nextjs-middleware-cache: nextjs-middleware-cache
+  next-js-cache-poisoning: nextjs-middleware-cache
+  nextjs-rsc-cache: nextjs-middleware-cache
+  CVE-2025-55182: CVE-2025-55182
+  CVE-2025-29927: CVE-2025-29927
+  CVE-2020-5284: CVE-2020-5284
+  CVE-2024-34351: CVE-2024-34351
+  CVE-2025-55184: CVE-2025-55184

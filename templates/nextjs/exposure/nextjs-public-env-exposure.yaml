@@ -1,0 +1,46 @@
+id: nextjs-public-env-exposure
+
+info:
+  name: Next.js - Sensitive NEXT_PUBLIC Environment Value Exposure
+  author: nextjs-nuclei-templates
+  severity: medium
+  description: |
+    The public Next.js runtime payload contains NEXT_PUBLIC_* variables whose
+    names look like secrets (SECRET, PRIVATE, PASSWORD, TOKEN, SERVICE_ROLE or
+    ADMIN). Values prefixed with NEXT_PUBLIC_ are embedded into client-side
+    JavaScript and are visible to every visitor.
+  reference:
+    - https://nextjs.org/docs/app/building-your-application/configuring/environment-variables#bundling-environment-variables-for-the-browser
+  metadata:
+    verified: true
+    max-request: 1
+    vendor: vercel
+    product: next.js
+    shodan-query: http.html:"__NEXT_DATA__"
+  tags: exposure,nextjs,react,env
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/"
+    host-redirects: true
+    max-redirects: 3
+
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+
+      - type: regex
+        part: body
+        regex:
+          - '(?i)"(NEXT_PUBLIC_[A-Z0-9_]*(?:SECRET|PRIVATE|PASSWORD|TOKEN|SERVICE_ROLE|ADMIN)[A-Z0-9_]*)"\s*:\s*"[^"]{6,}"'
+
+    extractors:
+      - type: regex
+        part: body
+        name: exposed_variable
+        group: 1
+        regex:
+          - '(?i)"(NEXT_PUBLIC_[A-Z0-9_]*(?:SECRET|PRIVATE|PASSWORD|TOKEN|SERVICE_ROLE|ADMIN)[A-Z0-9_]*)"\s*:\s*"[^"]{6,}"'

@@ -1,0 +1,62 @@
+id: nextjs-app-router-detect
+
+info:
+  name: Next.js App Router (React Server Components) - Detect
+  author: nextjs-nuclei-templates
+  severity: info
+  description: |
+    Detects Next.js applications that render with React Server Components
+    (App Router) by the React Flight payload streamed into the HTML
+    (self.__next_f.push) and/or an RSC response (text/x-component).
+  reference:
+    - https://nextjs.org/docs/app
+    - https://react.dev/reference/rsc/server-components
+  metadata:
+    verified: true
+    max-request: 2
+    vendor: vercel
+    product: next.js
+    shodan-query: http.html:"self.__next_f.push"
+  tags: tech,nextjs,react,rsc,detect
+
+flow: http(1) || http(2)
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/"
+    host-redirects: true
+    max-redirects: 3
+    matchers:
+      - type: regex
+        part: body
+        regex:
+          - 'self\.__next_f\.push'
+          - '__next_f'
+        condition: or
+
+  - method: GET
+    path:
+      - "{{BaseURL}}/"
+    headers:
+      RSC: "1"
+      Accept: "text/x-component"
+    host-redirects: true
+    max-redirects: 3
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: word
+        part: header
+        words:
+          - "text/x-component"
+        condition: or
+        case-insensitive: true
+      - type: regex
+        part: body
+        regex:
+          - '(?m)^[0-9a-f]+:'
+          - '\["\$","'
+        condition: or

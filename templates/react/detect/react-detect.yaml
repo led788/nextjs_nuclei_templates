@@ -1,0 +1,43 @@
+id: react-detect
+
+info:
+  name: React - Detect
+  author: nextjs-nuclei-templates
+  severity: info
+  description: |
+    Detects React applications by client-side markers such as data-reactroot,
+    React DOM bundles, React DevTools hooks or React hydration scripts.
+  reference:
+    - https://react.dev/
+  metadata:
+    verified: true
+    max-request: 1
+    vendor: meta
+    product: react
+  tags: tech,react,detect
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/"
+    host-redirects: true
+    max-redirects: 3
+
+    matchers-condition: or
+    matchers:
+      - type: word
+        part: body
+        words:
+          - "data-reactroot"
+          - "__REACT_DEVTOOLS_GLOBAL_HOOK__"
+          - "react-dom.production.min.js"
+          - "react-dom.development.js"
+          - "react.production.min.js"
+          - "react-dom.client"
+        condition: or
+        case-insensitive: true
+
+      - type: regex
+        part: body
+        regex:
+          - '(?i)["''][^"'']*react(?:-dom)?(?:@[0-9]+)?(?:\.[a-z0-9._-]+)?\.js(?:\?[^"'']*)?["'']'

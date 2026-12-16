@@ -1,0 +1,101 @@
+{
+  "updated": "2026-12-15T18:37:44+00:00",
+  "sources": {
+    "projectdiscovery": {
+      "repo": "https://github.com/projectdiscovery/nuclei-templates.git",
+      "ref": "main",
+      "commit": "c57c4bb23c52adb11b48acdd986c830d02aca771",
+      "license": "MIT",
+      "files": {
+        "file/keys/react/reactapp-password.yaml": {
+          "id": "reactapp-password",
+          "sha256": "6364b29f4d1471959c937af27c4e59b055cdae5f9d948e95256fb0e14bac243e"
+        },
+        "file/keys/react/reactapp-username.yaml": {
+          "id": "reactapp-username",
+          "sha256": "29e5531e85a56e83ef07de4f665961eeab2e6abbda27581598da7dde27ca7f5a"
+        },
+        "headless/cves/2025/CVE-2025-29927-HEADLESS.yaml": {
+          "id": "CVE-2025-29927-HEADLESS",
+          "sha256": "07366e060e81784ddf4f76fa795fc91bb87d0be20e05ab4ad4344c378e1ba279"
+        },
+        "http/cves/2017/CVE-2017-16877.yaml": {
+          "id": "CVE-2017-16877",
+          "sha256": "bd19b98eb25a328711c47c36143c1564c9eeed16b3198f99ddf4051723bfcc51"
+        },
+        "http/cves/2018/CVE-2018-6184.yaml": {
+          "id": "CVE-2018-6184",
+          "sha256": "45f433d4a1d670b1bc09f98698e9ff587bab01932f7e49c4cc302264bdddf727"
+        },
+        "http/cves/2020/CVE-2020-5284.yaml": {
+          "id": "CVE-2020-5284",
+          "sha256": "af4212a6e663a80f4e68470675a8b4b2f1f1ce0619ab94ba61f3dacbf500bebe"
+        },
+        "http/cves/2024/CVE-2024-34351.yaml": {
+          "id": "CVE-2024-34351",
+          "sha256": "902b17c2e82d5f5285a8ff3220651b2f5257abef41c52de54fcc29aba9453029"
+        },
+        "http/cves/2025/CVE-2025-11953.yaml": {
+          "id": "CVE-2025-11953",
+          "sha256": "680673a5e1be72a18c289ee561a2c61f46ffc7e84dc0d1334c3143cc92de942d"
+        },
+        "http/cves/2025/CVE-2025-29927.yaml": {
+          "id": "CVE-2025-29927",
+          "sha256": "245fa16dda75836b62f06941a1d2fbab8e6e3898a9964c1a1a8b6c25af4e2703"
+        },
+        "http/cves/2025/CVE-2025-55182.yaml": {
+          "id": "CVE-2025-55182",
+          "sha256": "ad8c308fadb42f03740e95b32b8b63c3b2b4c7c5bcdc15f09a05feeae8455d84"
+        },
+        "http/cves/2025/CVE-2025-55184.yaml": {
+          "id": "CVE-2025-55184",
+          "sha256": "1846d42c991c0c478836a2f7e979495fa64724f22578e9c9f98d8a2acf9974df"
+        },
+        "http/cves/2025/CVE-2025-57822.yaml": {
+          "id": "CVE-2025-57822",
+          "sha256": "7afbf0f36d809402be90b36063c24541c6505a3db7db0c7852e456d1713610c7"
+        },
+        "http/exposures/configs/nextjs-vite-public-env.yaml": {
+          "id": "nextjs-vite-public-env",
+          "sha256": "aff6911d2c82669e39f087a791afc5589a33187694f6db27ce0b5a6695c7dcde"
+        },
+        "http/exposures/files/next-js-config-file.yaml": {
+          "id": "next-js-config-file",
+          "sha256": "fe9bb9e15f0d0f4f3a9c52ce90a315cc86831513799104c893efac99f1a09394"
+        },
+        "http/exposures/files/reactapp-env-js.yaml": {
+          "id": "reactapp-env-js",
+          "sha256": "ba4b61ffd6953cb96f328ba9a868d2845aa577e5af5b5ec02049b8cbe7ef7e1a"
+        },
+        "http/exposures/tokens/react/react-app-password.yaml": {
+          "id": "react-app-password",
+          "sha256": "e92371e296451eac386007207e6f6be4c112c0efbce2423d4bb2700d5c0d25b7"
+        },
+        "http/exposures/tokens/react/react-app-username.yaml": {
+          "id": "react-app-username",
+          "sha256": "53feab046133f50833fd31c20d9acb99746ab28160d2f5eac50e5ee7b3144f86"
+        },
+        "http/vulnerabilities/nextjs/next-js-cache-poisoning.yaml": {
+          "id": "next-js-cache-poisoning",
+          "sha256": "ae40cad6a589a44d348b6e356fb9dd81c88ec964697558d35dbdd797f150b8e1"
+        },
+        "http/vulnerabilities/nextjs/nextjs-middleware-cache.yaml": {
+          "id": "nextjs-middleware-cache",
+          "sha256": "d5ea9bc80bd7ba86adbfd04a539949b2d99354c4192d6a3e64fca09e54a722ea"
+        },
+        "http/vulnerabilities/nextjs/nextjs-rsc-cache.yaml": {
+          "id": "nextjs-rsc-cache",
+          "sha256": "694f6ad94f9afad918b16a77b7179d28e200c21837ad08375aa69127a46c7e59"
+        },
+        "http/vulnerabilities/other/nextjs-redirect.yaml": {
+          "id": "nextjs-redirect",
+          "sha256": "eea5be165001bffc4533b5de9d621ab9c414923e3bb19c697ac7367be3bc1a46"
+        },
+        "javascript/cves/2026/CVE-2026-44578.yaml": {
+          "id": "CVE-2026-44578",
+          "sha256": "07ffd5cde3b77d49d2c8d2bf5730d28d03101fdcd776edc24268c74e302cd813"
+        }
+      }
+    }
+  }
+}

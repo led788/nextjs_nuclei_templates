@@ -1,0 +1,37 @@
+id: nextjs-detect
+
+info:
+  name: Next.js - Detect
+  author: nextjs-nuclei-templates
+  severity: info
+  description: |
+    Detects Next.js applications by static asset paths (/_next/static/), the
+    __NEXT_DATA__ runtime payload, React Server Components markers, or the
+    X-Powered-By / X-Nextjs-* response headers.
+  reference:
+    - https://nextjs.org/docs
+  metadata:
+    verified: true
+    max-request: 1
+    vendor: vercel
+    product: next.js
+  tags: tech,nextjs,react,detect
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/"
+    host-redirects: true
+    max-redirects: 3
+
+    matchers:
+      - type: dsl
+        dsl:
+          - "contains(tolower(header), 'x-powered-by: next.js')"
+          - "contains(tolower(header), 'x-nextjs-')"
+          - "contains(tolower(header), 'x-middleware-rewrite')"
+          - "contains(tolower(header), 'x-middleware-skip')"
+          - "contains(tolower(body), '/_next/static/')"
+          - "contains(tolower(body), '__next_data__')"
+          - "contains(body, 'self.__next_f.push')"
+        condition: or

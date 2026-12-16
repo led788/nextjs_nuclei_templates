@@ -1,0 +1,51 @@
+id: nextjs-env-exposure
+
+info:
+  name: Next.js - Environment File Exposure
+  author: nextjs-nuclei-templates
+  severity: high
+  description: |
+    A Next.js environment file (.env, .env.local, .env.production or
+    .env.development) is publicly accessible. It may contain NextAuth/Auth
+    secrets, database credentials, API tokens and other server-side secrets.
+  reference:
+    - https://nextjs.org/docs/app/building-your-application/configuring/environment-variables
+  metadata:
+    verified: true
+    max-request: 4
+    vendor: vercel
+    product: next.js
+  tags: exposure,nextjs,react,env,credentials
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/.env"
+      - "{{BaseURL}}/.env.local"
+      - "{{BaseURL}}/.env.production"
+      - "{{BaseURL}}/.env.development"
+
+    stop-at-first-match: true
+
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+
+      - type: regex
+        part: body
+        regex:
+          - '(?m)^[ \t]*(?:NEXT_PUBLIC_[A-Z0-9_]+|NEXTAUTH_(?:SECRET|URL)|AUTH_SECRET|DATABASE_URL|SUPABASE_[A-Z0-9_]*KEY|SENTRY_AUTH_TOKEN)[A-Z0-9_]*[ \t]*='
+
+      - type: dsl
+        dsl:
+          - "!contains(tolower(body), '<html') && !contains(tolower(body), '<!doctype')"
+
+    extractors:
+      - type: regex
+        part: body
+        name: env_keys
+        group: 1
+        regex:
+          - '(?m)^[ \t]*([A-Z][A-Z0-9_]+)[ \t]*='

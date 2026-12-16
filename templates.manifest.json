@@ -1,0 +1,397 @@
+{
+  "count": 23,
+  "templates": [
+    {
+      "path": "templates/intrusive/CVE-2025-55182.yaml",
+      "id": "CVE-2025-55182",
+      "name": "React Server Components - Remote Code Execution",
+      "severity": "critical",
+      "tags": [
+        "cve",
+        "cve2025",
+        "react",
+        "rce",
+        "nextjs",
+        "oast",
+        "kev",
+        "vkev",
+        "vuln",
+        "intrusive"
+      ],
+      "methods": [
+        "RAW"
+      ],
+      "kind": "intrusive"
+    },
+    {
+      "path": "templates/intrusive/nextjs/nextjs-middleware-cache.yaml",
+      "id": "nextjs-middleware-cache",
+      "name": "Next.js - Cache Poisoning",
+      "severity": "high",
+      "tags": [
+        "nextjs",
+        "cache",
+        "vuln",
+        "intrusive"
+      ],
+      "methods": [
+        "RAW"
+      ],
+      "kind": "intrusive"
+    },
+    {
+      "path": "templates/nextjs/detect/nextjs-app-router-detect.yaml",
+      "id": "nextjs-app-router-detect",
+      "name": "Next.js App Router (React Server Components) - Detect",
+      "severity": "info",
+      "tags": [
+        "tech",
+        "nextjs",
+        "react",
+        "rsc",
+        "detect"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/nextjs/detect/nextjs-detect.yaml",
+      "id": "nextjs-detect",
+      "name": "Next.js - Detect",
+      "severity": "info",
+      "tags": [
+        "tech",
+        "nextjs",
+        "react",
+        "detect"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/nextjs/exposure/nextjs-config-exposure.yaml",
+      "id": "nextjs-config-exposure",
+      "name": "Next.js - Config File Exposure",
+      "severity": "medium",
+      "tags": [
+        "exposure",
+        "nextjs",
+        "react",
+        "config"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/nextjs/exposure/nextjs-env-exposure.yaml",
+      "id": "nextjs-env-exposure",
+      "name": "Next.js - Environment File Exposure",
+      "severity": "high",
+      "tags": [
+        "exposure",
+        "nextjs",
+        "react",
+        "env",
+        "credentials"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/nextjs/exposure/nextjs-public-env-exposure.yaml",
+      "id": "nextjs-public-env-exposure",
+      "name": "Next.js - Sensitive NEXT_PUBLIC Environment Value Exposure",
+      "severity": "medium",
+      "tags": [
+        "exposure",
+        "nextjs",
+        "react",
+        "env"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/nextjs/exposure/nextjs-source-map-exposure.yaml",
+      "id": "nextjs-source-map-exposure",
+      "name": "Next.js - Public Source Maps Exposure",
+      "severity": "medium",
+      "tags": [
+        "exposure",
+        "nextjs",
+        "react",
+        "sourcemap"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/nextjs/vuln/CVE-2020-5284.yaml",
+      "id": "CVE-2020-5284",
+      "name": "Next.js <9.3.2 - Local File Inclusion",
+      "severity": "medium",
+      "tags": [
+        "cve",
+        "cve2020",
+        "nextjs",
+        "lfi",
+        "zeit",
+        "vuln",
+        "vkev"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/nextjs/vuln/CVE-2024-34351.yaml",
+      "id": "CVE-2024-34351",
+      "name": "Next.js - Server Side Request Forgery (SSRF)",
+      "severity": "high",
+      "tags": [
+        "cve",
+        "cve2024",
+        "vercel",
+        "nextjs",
+        "ssrf",
+        "vuln",
+        "oast"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/nextjs/vuln/CVE-2025-29927.yaml",
+      "id": "CVE-2025-29927",
+      "name": "Next.js Middleware Authorization Bypass",
+      "severity": "critical",
+      "tags": [
+        "cve",
+        "cve2025",
+        "nextjs",
+        "react",
+        "middleware",
+        "auth-bypass",
+        "kev",
+        "vuln"
+      ],
+      "methods": [
+        "RAW"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/nextjs/vuln/CVE-2026-94486.yaml",
+      "id": "CVE-2026-94486",
+      "name": "Next.js Dev Server MCP Endpoint - Cross-Site Access",
+      "severity": "low",
+      "tags": [
+        "cve",
+        "cve2026",
+        "nextjs",
+        "react",
+        "mcp",
+        "dev",
+        "exposure"
+      ],
+      "methods": [
+        "POST"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/react/detect/react-detect.yaml",
+      "id": "react-detect",
+      "name": "React - Detect",
+      "severity": "info",
+      "tags": [
+        "tech",
+        "react",
+        "detect"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/react/detect/react-server-components-detect.yaml",
+      "id": "react-server-components-detect",
+      "name": "React Server Components - Detect",
+      "severity": "info",
+      "tags": [
+        "tech",
+        "react",
+        "rsc",
+        "detect"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/react/vuln/CVE-2025-55184.yaml",
+      "id": "CVE-2025-55184",
+      "name": "React Server Components - Denial of Service",
+      "severity": "high",
+      "tags": [
+        "cve",
+        "cve2025",
+        "react",
+        "nextjs",
+        "denial-of-service",
+        "vkev"
+      ],
+      "methods": [
+        "RAW"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/upstream/projectdiscovery/CVE-2017-16877.yaml",
+      "id": "CVE-2017-16877",
+      "name": "Nextjs <2.4.1 - Local File Inclusion",
+      "severity": "high",
+      "tags": [
+        "cve",
+        "cve2017",
+        "nextjs",
+        "lfi",
+        "traversal",
+        "zeit",
+        "vuln"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/upstream/projectdiscovery/CVE-2018-6184.yaml",
+      "id": "CVE-2018-6184",
+      "name": "Zeit Next.js < 4.2.3 - Local File Inclusion",
+      "severity": "high",
+      "tags": [
+        "cve2018",
+        "cve",
+        "nextjs",
+        "lfi",
+        "traversal",
+        "zeit",
+        "vuln"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/upstream/projectdiscovery/CVE-2026-44578.yaml",
+      "id": "CVE-2026-44578",
+      "name": "Next.js WebSocket Upgrade Handler - SSRF",
+      "severity": "high",
+      "tags": [
+        "cve",
+        "cve2026",
+        "nextjs",
+        "ssrf",
+        "websocket",
+        "cloud"
+      ],
+      "methods": [],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/upstream/projectdiscovery/react-app-password.yaml",
+      "id": "react-app-password",
+      "name": "React App Password",
+      "severity": "info",
+      "tags": [
+        "react",
+        "exposure",
+        "tokens",
+        "vuln"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/upstream/projectdiscovery/react-app-username.yaml",
+      "id": "react-app-username",
+      "name": "React App Username",
+      "severity": "info",
+      "tags": [
+        "react",
+        "exposure",
+        "tokens",
+        "vuln"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/upstream/projectdiscovery/reactapp-env-js.yaml",
+      "id": "reactapp-env-js",
+      "name": "React App Environment Js",
+      "severity": "unknown",
+      "tags": [
+        "react",
+        "exposure",
+        "config",
+        "js",
+        "javascript",
+        "vuln"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/upstream/projectdiscovery/reactapp-password.yaml",
+      "id": "reactapp-password",
+      "name": "React App Password",
+      "severity": "info",
+      "tags": [
+        "react",
+        "keys",
+        "file"
+      ],
+      "methods": [],
+      "kind": "safe"
+    },
+    {
+      "path": "templates/upstream/projectdiscovery/reactapp-username.yaml",
+      "id": "reactapp-username",
+      "name": "React App Username",
+      "severity": "info",
+      "tags": [
+        "react",
+        "keys",
+        "file"
+      ],
+      "methods": [],
+      "kind": "safe"
+    }
+  ]
+}

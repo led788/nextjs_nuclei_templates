@@ -1,0 +1,7 @@
+# Critical + high non-intrusive Next.js/React checks.
+severity:
+  - critical
+  - high
+
+exclude-tags:
+  - intrusive
