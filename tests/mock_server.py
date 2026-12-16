@@ -24,7 +24,8 @@ NEXT_HTML = """<!doctype html>
 </body></html>"""
 
 CHUNK_JS = (
-    "window.next={version:'15.5.7'};\n"
+    'window.next={version:"15.5.7",appDir:true};\n'
+    'var reactBundle={bundleType:0,version:"19.2.0",rendererPackageName:"react-dom"};\n'
     "var marker='.version;if(\"19.2.0\")';\n"
     "console.log(marker);\n"
 )

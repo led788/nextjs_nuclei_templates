@@ -52,6 +52,22 @@ make scan-critical TARGET=https://example.com
 make scan-intrusive TARGET=https://example.com
 ```
 
+## Проверка версии Next.js/React по advisories
+
+Кроме Nuclei-шаблонов, репозиторий содержит `scripts/check_nextjs_version.py`: он
+забирает страницу и JS-чанки `/ _next/static/...`, находит `window.next={version:"..."}`
+и версию React, затем сверяет её с диапазонами из `data/advisories.json` (GitHub/OSV)
+и выводит JSON с подходящими critical/high advisories.
+
+```bash
+python3 scripts/check_nextjs_version.py --url https://example.com/
+python3 scripts/check_nextjs_version.py --url https://example.com/ --pretty
+python3 scripts/check_nextjs_version.py --url https://example.com/ --severity critical,high,medium
+```
+
+В SiteScrape этот скрипт выполняется на сервере сканирования вместе с Nuclei для
+Next.js-сайтов; найденные advisories записываются в `findings` с `producer=nuclei`.
+
 ## Обновление
 
 ```bash

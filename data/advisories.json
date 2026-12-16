@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:35:15+00:00",
+  "updated": "2026-12-16T09:55:51+00:00",
   "sources": {
     "github_advisories": "https://api.github.com/advisories",
     "osv": "https://api.osv.dev/v1/query",
@@ -106,7 +106,7 @@
       },
       "epss": {
         "percentage": 0.0906,
-        "percentile": 0.95544
+        "percentile": 0.95492
       },
       "cwes": [
         "CWE-22"
@@ -155,8 +155,8 @@
         "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
       },
       "epss": {
-        "percentage": 0.00958,
-        "percentile": 0.63121
+        "percentage": 0.0103,
+        "percentile": 0.65248
       },
       "cwes": [
         "CWE-79"
@@ -205,8 +205,8 @@
         "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
       },
       "epss": {
-        "percentage": 0.03105,
-        "percentile": 0.8842
+        "percentage": 0.03426,
+        "percentile": 0.89468
       },
       "cwes": [
         "CWE-79"
@@ -281,8 +281,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:L/I:L/A:N"
       },
       "epss": {
-        "percentage": 0.17321,
-        "percentile": 0.97287
+        "percentage": 0.38927,
+        "percentile": 0.98649
       },
       "cwes": [
         "CWE-23"
@@ -491,8 +491,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.007,
-        "percentile": 0.54893
+        "percentage": 0.00773,
+        "percentile": 0.57404
       },
       "cwes": [
         "CWE-601"
@@ -542,8 +542,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:L/A:N"
       },
       "epss": {
-        "percentage": 0.00935,
-        "percentile": 0.6243
+        "percentage": 0.01033,
+        "percentile": 0.6532
       },
       "cwes": [
         "CWE-601"
@@ -593,8 +593,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
       },
       "epss": {
-        "percentage": 0.01032,
-        "percentile": 0.65298
+        "percentage": 0.01139,
+        "percentile": 0.68106
       },
       "cwes": [
         "CWE-79"
@@ -646,8 +646,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.3651,
-        "percentile": 0.9859
+        "percentage": 0.47254,
+        "percentile": 0.98887
       },
       "cwes": [
         "CWE-20"
@@ -706,8 +706,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.01636,
-        "percentile": 0.77535
+        "percentage": 0.02224,
+        "percentile": 0.83565
       },
       "cwes": [
         "CWE-20",
@@ -759,8 +759,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N"
       },
       "epss": {
-        "percentage": 0.01475,
-        "percentile": 0.75127
+        "percentage": 0.01854,
+        "percentile": 0.8018
       },
       "cwes": [
         "CWE-451"
@@ -863,8 +863,8 @@
         "vector": null
       },
       "epss": {
-        "percentage": 0.01204,
-        "percentile": 0.69706
+        "percentage": 0.01608,
+        "percentile": 0.77103
       },
       "cwes": [],
       "ranges": [
@@ -914,8 +914,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:H/A:N"
       },
       "epss": {
-        "percentage": 0.01058,
-        "percentile": 0.66037
+        "percentage": 0.0119,
+        "percentile": 0.69396
       },
       "cwes": [
         "CWE-444"
@@ -966,8 +966,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.04647,
-        "percentile": 0.92164
+        "percentage": 0.05453,
+        "percentile": 0.93073
       },
       "cwes": [
         "CWE-918"
@@ -1068,8 +1068,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.51809,
-        "percentile": 0.99022
+        "percentage": 0.61026,
+        "percentile": 0.99189
       },
       "cwes": [
         "CWE-349",
@@ -1127,8 +1127,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U"
       },
       "epss": {
-        "percentage": 0.00611,
-        "percentile": 0.50985
+        "percentage": 0.00732,
+        "percentile": 0.56021
       },
       "cwes": [
         "CWE-674"
@@ -1178,8 +1178,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.03466,
-        "percentile": 0.89645
+        "percentage": 0.03995,
+        "percentile": 0.90979
       },
       "cwes": [
         "CWE-285",
@@ -1231,8 +1231,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
       },
       "epss": {
-        "percentage": 0.00718,
-        "percentile": 0.55575
+        "percentage": 0.00802,
+        "percentile": 0.58344
       },
       "cwes": [
         "CWE-770"
@@ -1293,8 +1293,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
       },
       "epss": {
-        "percentage": 0.95237,
-        "percentile": 0.99876
+        "percentage": 0.99225,
+        "percentile": 0.99937
       },
       "cwes": [
         "CWE-285",
@@ -1370,8 +1370,8 @@
         "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:U"
       },
       "epss": {
-        "percentage": 0.00366,
-        "percentile": 0.32491
+        "percentage": 0.00431,
+        "percentile": 0.39158
       },
       "cwes": [
         "CWE-200"
@@ -1439,8 +1439,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.00768,
-        "percentile": 0.57298
+        "percentage": 0.00836,
+        "percentile": 0.59385
       },
       "cwes": [
         "CWE-362"
@@ -1496,8 +1496,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00236,
-        "percentile": 0.15348
+        "percentage": 0.00256,
+        "percentile": 0.18158
       },
       "cwes": [
         "CWE-1385"
@@ -1553,8 +1553,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.00844,
-        "percentile": 0.59666
+        "percentage": 0.01139,
+        "percentile": 0.68104
       },
       "cwes": [
         "CWE-444"
@@ -1607,8 +1607,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
       },
       "epss": {
-        "percentage": 0.00433,
-        "percentile": 0.39399
+        "percentage": 0.00512,
+        "percentile": 0.45242
       },
       "cwes": [
         "CWE-444"
@@ -1662,8 +1662,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N"
       },
       "epss": {
-        "percentage": 0.02388,
-        "percentile": 0.84766
+        "percentage": 0.02848,
+        "percentile": 0.87348
       },
       "cwes": [
         "CWE-918"
@@ -1720,8 +1720,8 @@
         "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.0035,
-        "percentile": 0.30496
+        "percentage": 0.00402,
+        "percentile": 0.36466
       },
       "cwes": [
         "CWE-524"
@@ -1779,8 +1779,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N"
       },
       "epss": {
-        "percentage": 0.00605,
-        "percentile": 0.50634
+        "percentage": 0.00696,
+        "percentile": 0.54699
       },
       "cwes": [
         "CWE-20"
@@ -1927,8 +1927,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
       },
       "epss": {
-        "percentage": 0.99548,
-        "percentile": 0.99951
+        "percentage": 0.99731,
+        "percentile": 0.99952
       },
       "cwes": [
         "CWE-502"
@@ -2122,8 +2122,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.54107,
-        "percentile": 0.99073
+        "percentage": 0.65878,
+        "percentile": 0.99297
       },
       "cwes": [
         "CWE-400",
@@ -2309,8 +2309,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.55013,
-        "percentile": 0.9909
+        "percentage": 0.63995,
+        "percentile": 0.99255
       },
       "cwes": [
         "CWE-497",
@@ -2811,8 +2811,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.13337,
-        "percentile": 0.96627
+        "percentage": 0.15451,
+        "percentile": 0.96944
       },
       "cwes": [
         "CWE-400",
@@ -2996,8 +2996,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.00429,
-        "percentile": 0.39066
+        "percentage": 0.00487,
+        "percentile": 0.43597
       },
       "cwes": [
         "CWE-400",
@@ -3057,8 +3057,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.00372,
-        "percentile": 0.33197
+        "percentage": 0.00427,
+        "percentile": 0.38786
       },
       "cwes": [
         "CWE-400",
@@ -3288,8 +3288,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.01981,
-        "percentile": 0.81575
+        "percentage": 0.02581,
+        "percentile": 0.85955
       },
       "cwes": [
         "CWE-400"
@@ -3472,8 +3472,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00641,
-        "percentile": 0.52419
+        "percentage": 0.00855,
+        "percentile": 0.60003
       },
       "cwes": [
         "CWE-400"
@@ -3530,8 +3530,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00408,
-        "percentile": 0.37114
+        "percentage": 0.00488,
+        "percentile": 0.43672
       },
       "cwes": [
         "CWE-444"
@@ -3589,8 +3589,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00541,
-        "percentile": 0.47108
+        "percentage": 0.00746,
+        "percentile": 0.56538
       },
       "cwes": [
         "CWE-770"
@@ -3641,8 +3641,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00164,
-        "percentile": 0.05696
+        "percentage": 0.00196,
+        "percentile": 0.09607
       },
       "cwes": [
         "CWE-1385"
@@ -3693,8 +3693,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.0021,
-        "percentile": 0.11675
+        "percentage": 0.00246,
+        "percentile": 0.16636
       },
       "cwes": [
         "CWE-352"
@@ -3747,8 +3747,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.01371,
-        "percentile": 0.73294
+        "percentage": 0.01725,
+        "percentile": 0.78656
       },
       "cwes": [
         "CWE-400",
@@ -3986,8 +3986,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.01376,
-        "percentile": 0.73389
+        "percentage": 0.01656,
+        "percentile": 0.77764
       },
       "cwes": [
         "CWE-288"
@@ -4044,8 +4044,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.00579,
-        "percentile": 0.49277
+        "percentage": 0.00888,
+        "percentile": 0.60962
       },
       "cwes": [
         "CWE-288",
@@ -4112,8 +4112,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.00687,
-        "percentile": 0.54409
+        "percentage": 0.00827,
+        "percentile": 0.59136
       },
       "cwes": [
         "CWE-863"
@@ -4170,8 +4170,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
       },
       "epss": {
-        "percentage": 0.00278,
-        "percentile": 0.21483
+        "percentage": 0.0031,
+        "percentile": 0.25434
       },
       "cwes": [
         "CWE-349"
@@ -4228,8 +4228,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N"
       },
       "epss": {
-        "percentage": 0.00517,
-        "percentile": 0.4564
+        "percentage": 0.00648,
+        "percentile": 0.52658
       },
       "cwes": [
         "CWE-288"
@@ -4343,8 +4343,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.31955,
-        "percentile": 0.98402
+        "percentage": 0.35539,
+        "percentile": 0.98522
       },
       "cwes": [
         "CWE-918"
@@ -4401,8 +4401,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N"
       },
       "epss": {
-        "percentage": 0.00228,
-        "percentile": 0.14218
+        "percentage": 0.0023,
+        "percentile": 0.14554
       },
       "cwes": [
         "CWE-79"
@@ -4517,8 +4517,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.00556,
-        "percentile": 0.47987
+        "percentage": 0.00767,
+        "percentile": 0.57241
       },
       "cwes": [
         "CWE-770"
@@ -4575,8 +4575,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.00684,
-        "percentile": 0.54315
+        "percentage": 0.00862,
+        "percentile": 0.60206
       },
       "cwes": [
         "CWE-770"
@@ -4635,8 +4635,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.01385,
-        "percentile": 0.73556
+        "percentage": 0.01557,
+        "percentile": 0.76393
       },
       "cwes": [
         "CWE-400",
@@ -4820,8 +4820,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
       },
       "epss": {
-        "percentage": 0.00211,
-        "percentile": 0.1186
+        "percentage": 0.00223,
+        "percentile": 0.13545
       },
       "cwes": [
         "CWE-328"
@@ -4878,8 +4878,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:L"
       },
       "epss": {
-        "percentage": 0.00282,
-        "percentile": 0.21961
+        "percentage": 0.00306,
+        "percentile": 0.24971
       },
       "cwes": [
         "CWE-436"
@@ -5113,8 +5113,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.01226,
-        "percentile": 0.7027
+        "percentage": 0.01414,
+        "percentile": 0.74032
       },
       "cwes": [
         "CWE-285"
@@ -5165,8 +5165,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00942,
-        "percentile": 0.6265
+        "percentage": 0.01065,
+        "percentile": 0.66243
       },
       "cwes": [
         "CWE-918"
@@ -5283,8 +5283,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.01055,
-        "percentile": 0.65952
+        "percentage": 0.01375,
+        "percentile": 0.73359
       },
       "cwes": [
         "CWE-834"
@@ -5342,8 +5342,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:L/SI:L/SA:N"
       },
       "epss": {
-        "percentage": 0.00818,
-        "percentile": 0.58868
+        "percentage": 0.00925,
+        "percentile": 0.62069
       },
       "cwes": [
         "CWE-918"
@@ -5401,8 +5401,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00522,
-        "percentile": 0.45994
+        "percentage": 0.00675,
+        "percentile": 0.53849
       },
       "cwes": [
         "CWE-407"
@@ -5692,8 +5692,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
       },
       "epss": {
-        "percentage": 0.26886,
-        "percentile": 0.98143
+        "percentage": 0.30478,
+        "percentile": 0.98304
       },
       "cwes": [
         "CWE-22"
@@ -5803,8 +5803,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00118,
-        "percentile": 0.01827
+        "percentage": 0.00141,
+        "percentile": 0.03506
       },
       "cwes": [
         "CWE-346"
@@ -6019,8 +6019,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00151,
-        "percentile": 0.04342
+        "percentage": 0.00179,
+        "percentile": 0.0761
       },
       "cwes": [
         "CWE-346"
@@ -6292,8 +6292,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00394,
-        "percentile": 0.35675
+        "percentage": 0.00544,
+        "percentile": 0.47241
       },
       "cwes": [
         "CWE-770"

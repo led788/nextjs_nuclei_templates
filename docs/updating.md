@@ -30,3 +30,12 @@ make test       # smoke-тесты positive/negative на mock-сервере
 make dedupe     # уникальность ID и политика тегов
 make manifest   # templates.manifest.json + docs/templates.md
 ```
+
+После обновления `data/advisories.json` проверьте сопоставление версий:
+
+```bash
+python3 scripts/check_nextjs_version.py --url https://example.com/ --pretty
+```
+
+Скрипт определяет версию Next.js/React по JS-чанкам и матчит её с диапазонами
+advisories; medium/low включаются только явным `--severity`.
