@@ -26,6 +26,8 @@ def test_match_advisories_current_ranges():
     advisories = cv.load_advisories(ROOT / "data" / "advisories.json")
     m = {a["id"] for a in cv.match_advisories({"next": "15.5.27"}, advisories)}
     assert "GHSA-2464-fhr4-w9xw" in m  # SVG image optimization RCE, fixed 15.5.28
+    svg = next(a for a in cv.match_advisories({"next": "15.5.27"}, advisories) if a["id"] == "GHSA-2464-fhr4-w9xw")
+    assert svg["cve"] == "CVE-2026-96889"
     assert "GHSA-p3m5-59mp-jv5r" in m  # Server Actions DoS, fixed 15.5.28
     assert "GHSA-2xp9-vwfh-vxw4" not in m  # fixed 15.5.24
 

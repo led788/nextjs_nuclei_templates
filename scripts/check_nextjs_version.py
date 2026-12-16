@@ -251,6 +251,14 @@ def load_advisories(path: Path) -> list[dict]:
     return data if isinstance(data, list) else []
 
 
+def _extract_cve(advisory: dict) -> str | None:
+    if advisory.get("cve"):
+        return str(advisory["cve"])
+    text = " ".join(str(x) for x in (advisory.get("references") or []))
+    m = re.search(r"CVE-\d{4}-\d{4,}", text)
+    return m.group(0) if m else None
+
+
 def match_advisories(
     versions: dict[str, str | None],
     advisories: list[dict],
@@ -286,7 +294,7 @@ def match_advisories(
         matches.append(
             {
                 "id": advisory.get("id"),
-                "cve": advisory.get("cve"),
+                "cve": _extract_cve(advisory),
                 "aliases": advisory.get("aliases") or [],
                 "severity": severity,
                 "summary": advisory.get("summary") or "",
