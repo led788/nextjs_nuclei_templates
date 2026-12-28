@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:55:51+00:00",
+  "updated": "2026-12-28T13:30:38+00:00",
   "sources": {
     "github_advisories": "https://api.github.com/advisories",
     "osv": "https://api.osv.dev/v1/query",
@@ -30,7 +30,7 @@
       "react": 2,
       "react-dom": 1
     },
-    "known_exploited": 1
+    "known_exploited": 2
   },
   "advisories": [
     {
@@ -106,7 +106,7 @@
       },
       "epss": {
         "percentage": 0.0906,
-        "percentile": 0.95492
+        "percentile": 0.95501
       },
       "cwes": [
         "CWE-22"
@@ -156,7 +156,7 @@
       },
       "epss": {
         "percentage": 0.0103,
-        "percentile": 0.65248
+        "percentile": 0.65503
       },
       "cwes": [
         "CWE-79"
@@ -206,7 +206,7 @@
       },
       "epss": {
         "percentage": 0.03426,
-        "percentile": 0.89468
+        "percentile": 0.89513
       },
       "cwes": [
         "CWE-79"
@@ -492,7 +492,7 @@
       },
       "epss": {
         "percentage": 0.00773,
-        "percentile": 0.57404
+        "percentile": 0.57469
       },
       "cwes": [
         "CWE-601"
@@ -543,7 +543,7 @@
       },
       "epss": {
         "percentage": 0.01033,
-        "percentile": 0.6532
+        "percentile": 0.65508
       },
       "cwes": [
         "CWE-601"
@@ -915,7 +915,7 @@
       },
       "epss": {
         "percentage": 0.0119,
-        "percentile": 0.69396
+        "percentile": 0.69507
       },
       "cwes": [
         "CWE-444"
@@ -1068,8 +1068,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.61026,
-        "percentile": 0.99189
+        "percentage": 0.61639,
+        "percentile": 0.99212
       },
       "cwes": [
         "CWE-349",
@@ -1232,7 +1232,7 @@
       },
       "epss": {
         "percentage": 0.00802,
-        "percentile": 0.58344
+        "percentile": 0.58455
       },
       "cwes": [
         "CWE-770"
@@ -1283,7 +1283,7 @@
         "next"
       ],
       "published": "2025-03-21",
-      "updated": "2026-03-02",
+      "updated": "2026-12-22",
       "summary": "Authorization Bypass in Next.js Middleware",
       "description": "# Impact\nIt is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware.\n\n# Patches\n* For Next.js 15.x, this issue is fixed in `15.2.3`\n* For Next.js 14.x, this issue is fixed in `14.2.25`\n* For Next.js 13.x, this issue is fixed in 13.5.9\n* For Next.js 12.x, this issue is fixed in 12.3.5\n* For Next.js 11.x, consult the below workaround.\n\n_Note: Next.js deployments hosted on Vercel are automatically protected against this vulnerability._\n\n# Workaround\nIf patching to a safe version is infeasible, we recommend that you prevent external user requests which contain the `x-middleware-subrequest` header from reaching your Next.js application.\n\n## Credits\n\n- Allam Rachid (zhero;)\n- Allam Yasser (inzo_)",
       "severity": "critical",
@@ -1293,8 +1293,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
       },
       "epss": {
-        "percentage": 0.99225,
-        "percentile": 0.99937
+        "percentage": 0.99026,
+        "percentile": 0.99931
       },
       "cwes": [
         "CWE-285",
@@ -1331,23 +1331,28 @@
       "references": [
         "http://www.openwall.com/lists/oss-security/2025/03/23/3",
         "http://www.openwall.com/lists/oss-security/2025/03/23/4",
+        "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita",
         "https://github.com/advisories/GHSA-f82v-jwr5-mffw",
         "https://github.com/vercel/next.js",
         "https://github.com/vercel/next.js/commit/52a078da3884efe6501613c7834a3d02a91676d2",
         "https://github.com/vercel/next.js/commit/5fd3ae8f8542677c6294f32d18022731eab6fe48",
         "https://github.com/vercel/next.js/releases/tag/v12.3.5",
         "https://github.com/vercel/next.js/releases/tag/v13.5.9",
+        "https://github.com/vercel/next.js/releases/tag/v14.2.25",
+        "https://github.com/vercel/next.js/releases/tag/v15.2.3",
         "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw",
         "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
         "https://security.netapp.com/advisory/ntap-20250328-0002",
-        "https://vercel.com/changelog/vercel-firewall-proactively-protects-against-vulnerability-with-middleware"
+        "https://vercel.com/changelog/vercel-firewall-proactively-protects-against-vulnerability-with-middleware",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927"
       ],
       "url": "https://github.com/advisories/GHSA-f82v-jwr5-mffw",
       "sources": [
+        "cisa-kev",
         "github",
         "osv"
       ],
-      "known_exploited": false
+      "known_exploited": true
     },
     {
       "id": "GHSA-223j-4rm8-mrmf",
@@ -1440,7 +1445,7 @@
       },
       "epss": {
         "percentage": 0.00836,
-        "percentile": 0.59385
+        "percentile": 0.59553
       },
       "cwes": [
         "CWE-362"
@@ -1496,8 +1501,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00256,
-        "percentile": 0.18158
+        "percentage": 0.00262,
+        "percentile": 0.18443
       },
       "cwes": [
         "CWE-1385"
@@ -1663,7 +1668,7 @@
       },
       "epss": {
         "percentage": 0.02848,
-        "percentile": 0.87348
+        "percentile": 0.87505
       },
       "cwes": [
         "CWE-918"
@@ -2996,8 +3001,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.00487,
-        "percentile": 0.43597
+        "percentage": 0.00522,
+        "percentile": 0.45624
       },
       "cwes": [
         "CWE-400",
@@ -3057,8 +3062,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.00427,
-        "percentile": 0.38786
+        "percentage": 0.00457,
+        "percentile": 0.4099
       },
       "cwes": [
         "CWE-400",
@@ -3288,8 +3293,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.02581,
-        "percentile": 0.85955
+        "percentage": 0.02669,
+        "percentile": 0.86637
       },
       "cwes": [
         "CWE-400"
@@ -3530,8 +3535,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00488,
-        "percentile": 0.43672
+        "percentage": 0.00536,
+        "percentile": 0.46483
       },
       "cwes": [
         "CWE-444"
@@ -3642,7 +3647,7 @@
       },
       "epss": {
         "percentage": 0.00196,
-        "percentile": 0.09607
+        "percentile": 0.09484
       },
       "cwes": [
         "CWE-1385"
@@ -3694,7 +3699,7 @@
       },
       "epss": {
         "percentage": 0.00246,
-        "percentile": 0.16636
+        "percentile": 0.16484
       },
       "cwes": [
         "CWE-352"
@@ -4112,8 +4117,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
       },
       "epss": {
-        "percentage": 0.00827,
-        "percentile": 0.59136
+        "percentage": 0.02888,
+        "percentile": 0.87681
       },
       "cwes": [
         "CWE-863"
@@ -4402,7 +4407,7 @@
       },
       "epss": {
         "percentage": 0.0023,
-        "percentile": 0.14554
+        "percentile": 0.14482
       },
       "cwes": [
         "CWE-79"
@@ -4460,7 +4465,7 @@
       },
       "epss": {
         "percentage": 0.00232,
-        "percentile": 0.14811
+        "percentile": 0.14359
       },
       "cwes": [
         "CWE-79"
@@ -4518,7 +4523,7 @@
       },
       "epss": {
         "percentage": 0.00767,
-        "percentile": 0.57241
+        "percentile": 0.57456
       },
       "cwes": [
         "CWE-770"
@@ -4576,7 +4581,7 @@
       },
       "epss": {
         "percentage": 0.00862,
-        "percentile": 0.60206
+        "percentile": 0.60498
       },
       "cwes": [
         "CWE-770"
@@ -4635,8 +4640,8 @@
         "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
       },
       "epss": {
-        "percentage": 0.01557,
-        "percentile": 0.76393
+        "percentage": 0.01591,
+        "percentile": 0.77106
       },
       "cwes": [
         "CWE-400",
@@ -4821,7 +4826,7 @@
       },
       "epss": {
         "percentage": 0.00223,
-        "percentile": 0.13545
+        "percentile": 0.1346
       },
       "cwes": [
         "CWE-328"
@@ -4936,8 +4941,8 @@
         "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00388,
-        "percentile": 0.35068
+        "percentage": 0.00357,
+        "percentile": 0.3114
       },
       "cwes": [
         "CWE-116"
@@ -5054,8 +5059,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00372,
-        "percentile": 0.33134
+        "percentage": 0.00342,
+        "percentile": 0.29313
       },
       "cwes": [
         "CWE-524"
@@ -5166,7 +5171,7 @@
       },
       "epss": {
         "percentage": 0.01065,
-        "percentile": 0.66243
+        "percentile": 0.66517
       },
       "cwes": [
         "CWE-918"
@@ -5284,7 +5289,7 @@
       },
       "epss": {
         "percentage": 0.01375,
-        "percentile": 0.73359
+        "percentile": 0.73511
       },
       "cwes": [
         "CWE-834"
@@ -5342,8 +5347,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:L/SI:L/SA:N"
       },
       "epss": {
-        "percentage": 0.00925,
-        "percentile": 0.62069
+        "percentage": 0.00851,
+        "percentile": 0.60022
       },
       "cwes": [
         "CWE-918"
@@ -5463,7 +5468,7 @@
       },
       "epss": {
         "percentage": 0.00329,
-        "percentile": 0.28097
+        "percentile": 0.27392
       },
       "cwes": [
         "CWE-400",
@@ -5692,8 +5697,8 @@
         "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
       },
       "epss": {
-        "percentage": 0.30478,
-        "percentile": 0.98304
+        "percentage": 0.34826,
+        "percentile": 0.98513
       },
       "cwes": [
         "CWE-22"
@@ -5804,7 +5809,7 @@
       },
       "epss": {
         "percentage": 0.00141,
-        "percentile": 0.03506
+        "percentile": 0.03491
       },
       "cwes": [
         "CWE-346"
@@ -5968,7 +5973,7 @@
       },
       "epss": {
         "percentage": 0.00342,
-        "percentile": 0.29768
+        "percentile": 0.29486
       },
       "cwes": [
         "CWE-918"
@@ -6020,7 +6025,7 @@
       },
       "epss": {
         "percentage": 0.00179,
-        "percentile": 0.0761
+        "percentile": 0.07493
       },
       "cwes": [
         "CWE-346"
@@ -6241,7 +6246,7 @@
       },
       "epss": {
         "percentage": 0.00205,
-        "percentile": 0.1113
+        "percentile": 0.10487
       },
       "cwes": [
         "CWE-524"
@@ -6351,8 +6356,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N"
       },
       "epss": {
-        "percentage": 0.03154,
-        "percentile": 0.88516
+        "percentage": 0.06554,
+        "percentile": 0.94158
       },
       "cwes": [
         "CWE-502"
@@ -6592,8 +6597,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00362,
-        "percentile": 0.32047
+        "percentage": 0.00376,
+        "percentile": 0.33029
       },
       "cwes": [
         "CWE-362"
@@ -6644,8 +6649,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00318,
-        "percentile": 0.26754
+        "percentage": 0.00331,
+        "percentile": 0.27585
       },
       "cwes": [
         "CWE-362"
@@ -6697,8 +6702,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00444,
-        "percentile": 0.40379
+        "percentage": 0.00812,
+        "percentile": 0.58788
       },
       "cwes": [
         "CWE-1287"
@@ -6758,8 +6763,8 @@
         "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00409,
-        "percentile": 0.37209
+        "percentage": 0.00424,
+        "percentile": 0.38207
       },
       "cwes": [
         "CWE-200",
@@ -6820,8 +6825,8 @@
         "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00479,
-        "percentile": 0.42973
+        "percentage": 0.00498,
+        "percentile": 0.43949
       },
       "cwes": [
         "CWE-444"
@@ -6881,8 +6886,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00414,
-        "percentile": 0.37743
+        "percentage": 0.0043,
+        "percentile": 0.38649
       },
       "cwes": [
         "CWE-694"
@@ -6934,8 +6939,8 @@
         "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N"
       },
       "epss": {
-        "percentage": 0.00225,
-        "percentile": 0.14073
+        "percentage": 0.00234,
+        "percentile": 0.14658
       },
       "cwes": [
         "CWE-349"
